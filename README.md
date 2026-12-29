@@ -1,6 +1,7 @@
 # backlog-priorizacao
 
 [![CI](https://github.com/M2-Labor/snippet_backlog-priorizacao/actions/workflows/ci.yml/badge.svg)](https://github.com/M2-Labor/snippet_backlog-priorizacao/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white) ![Tests](https://img.shields.io/badge/tests-15%20passed-brightgreen)
 
 Priorização de backlog com **RICE** e KPIs de entrega por status e esforço.
 Ferramenta executável para gestão de demandas de IP&D. Stdlib only.
