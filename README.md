@@ -1,0 +1,50 @@
+# backlog-priorizacao
+
+[![CI](https://github.com/M2-Labor/snippet_backlog-priorizacao/actions/workflows/ci.yml/badge.svg)](https://github.com/M2-Labor/snippet_backlog-priorizacao/actions/workflows/ci.yml)
+
+Priorização de backlog com **RICE** e KPIs de entrega por status e esforço.
+Ferramenta executável para gestão de demandas de IP&D. Stdlib only.
+
+## Como rodar
+
+```bash
+python run.py
+```
+
+Testes:
+
+```bash
+python -m pytest -q --cov=backlog --cov-report=term
+```
+
+## O que prova
+
+- Cálculo **RICE** válido com validação de campos e faixas
+- Ranking determinístico do backlog por score
+- Filtro por status (`backlog`, `em_andamento`, `concluido`)
+- KPIs de entrega: total, contagem por status, esforço total e concluído
+- 9 testes offline
+
+## Output real
+
+```text
+$ python run.py
+ranking RICE:
+  1. automatizar triagem de chamados -> 240.0 (backlog)
+  2. integração ERP -> 129.23 (concluido)
+  3. dashboard de produtividade -> 72.0 (em_andamento)
+kpis: {'total': 3, 'por_status': {'backlog': 1, 'em_andamento': 1, 'concluido': 1}, 'esforco_total': 21.0, 'esforco_concluido': 13.0}
+```
+
+## Limitação
+
+Não lê Jira/Trello/GitHub Issues; entrada é uma lista de dicionários. Próximo
+passo: importar/exportar CSV e adicionar WSJF como alternativa ao RICE.
+
+## Estrutura
+
+```text
+backlog.py     # RICE, filtro e KPIs
+run.py         # demo offline
+test_backlog.py
+```
