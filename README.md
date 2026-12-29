@@ -5,6 +5,13 @@
 Priorização de backlog com **RICE** e KPIs de entrega por status e esforço.
 Ferramenta executável para gestão de demandas de IP&D. Stdlib only.
 
+## Em 30 segundos
+
+- **Problema:** priorizar backlog por opinião não sustenta decisão nem discurso com diretoria.
+- **Decisão:** pontuar cada item por RICE (alcance × impacto × confiança ÷ esforço) com validação de faixas, ranking determinístico e KPIs por status.
+- **Prova:** ranking + resumo de KPIs na demo; 9 testes offline.
+- **Limitação:** entrada manual em lista; não integra Jira/Trello nem calcula WSJF.
+
 ## Como rodar
 
 ```bash
