@@ -43,6 +43,12 @@ ranking RICE:
 kpis: {'total': 3, 'por_status': {'backlog': 1, 'em_andamento': 1, 'concluido': 1}, 'esforco_total': 21.0, 'esforco_concluido': 13.0}
 ```
 
+## Métricas Kanban (proposta 24 absorvida)
+
+`kanban.py` calcula `lead_time_medio`, `cycle_time_medio`, `throughput` e `wip`
+a partir de itens com `criado_em`/`iniciado_em`/`concluido_em` — 6 testes
+offline em `test_kanban.py`.
+
 ## Limitação
 
 Não lê Jira/Trello/GitHub Issues; entrada é uma lista de dicionários. Próximo

@@ -8,6 +8,7 @@ Uso::
 from __future__ import annotations
 
 from backlog import Item, priorizar, resumo_kpis
+from kanban import metricas_kanban
 
 ITENS: list[Item] = [
     {
@@ -47,6 +48,15 @@ def main() -> int:
     for posicao, item in enumerate(priorizar(ITENS), start=1):
         print(f"  {posicao}. {item['nome']} -> {item['score']} ({item['status']})")
     print("kpis:", resumo_kpis(ITENS))
+    print(
+        "kanban:",
+        metricas_kanban(
+            [
+                {"criado_em": 0, "iniciado_em": 1, "concluido_em": 5},
+                {"criado_em": 0, "iniciado_em": 3, "concluido_em": None},
+            ]
+        ),
+    )
     return 0
 
 
